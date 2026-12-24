@@ -70,4 +70,5 @@ Testing/
 linkedList
 index.txt
 .vscode
-linkedList.dSYM
+linkedList
+linkedList.dSYM/
